@@ -14,3 +14,9 @@ add_executable(lab03
 )
 
 target_link_libraries(lab03 PRIVATE Threads::Threads)
+
+add_executable(lab03_task2
+    cpp/task2.cpp
+)
+
+target_link_libraries(lab03_task2 PRIVATE Threads::Threads)
